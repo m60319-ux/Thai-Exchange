@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-23T14:58:24+00:00",
+  "checked_at": "2026-12-24T07:26:57+00:00",
   "official": {
     "cathay": {
       "status": "ok",
       "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
       "retrieval": "official_direct",
-      "quoted_at": "2026-12-23T22:58:21+08:00",
+      "quoted_at": "2026-12-24T15:26:53+08:00",
       "bank_name": "國泰世華銀行",
       "cash_sell": {
-        "USD": 33.43,
-        "EUR": 35.91,
-        "JPY": 0.209,
-        "CNY": 4.986
+        "USD": 33.34,
+        "EUR": 35.89,
+        "JPY": 0.2083,
+        "CNY": 4.988
       },
       "unsupported": [
         "KRW"
@@ -22,13 +22,13 @@
       "status": "ok",
       "source": "https://my.taishinbank.com.tw/AccWeb/AW2/AW02020004.jsp",
       "retrieval": "official_direct",
-      "quoted_at": "2026-12-23T22:58:00+08:00",
+      "quoted_at": "2026-12-24T15:26:00+08:00",
       "bank_name": "台新銀行",
       "cash_sell": {
-        "CNY": 4.9696,
-        "EUR": 35.814,
-        "JPY": 0.2085,
-        "USD": 33.339
+        "CNY": 4.9819,
+        "EUR": 35.841,
+        "JPY": 0.2082,
+        "USD": 33.29
       },
       "unsupported": [
         "KRW"
@@ -38,13 +38,13 @@
       "status": "ok",
       "source": "https://www.grandsuperrich.com/rate.php",
       "retrieval": "official_direct",
-      "quoted_at": "2026-12-23T17:13:32+07:00",
+      "quoted_at": "2026-12-24T14:09:55+07:00",
       "cash_buy": {
-        "USD": 34.0,
-        "EUR": 36.3,
-        "JPY": 0.211,
-        "TWD": 1.03,
-        "KRW": 0.0253,
+        "USD": 33.91,
+        "EUR": 36.15,
+        "JPY": 0.2105,
+        "TWD": 1.025,
+        "KRW": 0.0252,
         "CNY": 5.07
       },
       "denomination_labels": {
@@ -60,38 +60,38 @@
       "status": "ok",
       "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
       "retrieval": "official_cascade",
-      "quoted_at": "2026-12-23T22:58:21+08:00",
+      "quoted_at": "2026-12-24T15:26:53+08:00",
       "bank_name": "國泰世華 → 台新（依幣別回退）",
       "cash_sell": {
-        "USD": 33.43,
-        "EUR": 35.91,
-        "JPY": 0.209,
-        "CNY": 4.986
+        "USD": 33.34,
+        "EUR": 35.89,
+        "JPY": 0.2083,
+        "CNY": 4.988
       },
       "currency_sources": {
         "USD": {
           "bank": "cathay",
           "bank_name": "國泰世華銀行",
           "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
-          "quoted_at": "2026-12-23T22:58:21+08:00"
+          "quoted_at": "2026-12-24T15:26:53+08:00"
         },
         "EUR": {
           "bank": "cathay",
           "bank_name": "國泰世華銀行",
           "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
-          "quoted_at": "2026-12-23T22:58:21+08:00"
+          "quoted_at": "2026-12-24T15:26:53+08:00"
         },
         "JPY": {
           "bank": "cathay",
           "bank_name": "國泰世華銀行",
           "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
-          "quoted_at": "2026-12-23T22:58:21+08:00"
+          "quoted_at": "2026-12-24T15:26:53+08:00"
         },
         "CNY": {
           "bank": "cathay",
           "bank_name": "國泰世華銀行",
           "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
-          "quoted_at": "2026-12-23T22:58:21+08:00"
+          "quoted_at": "2026-12-24T15:26:53+08:00"
         }
       },
       "unsupported": [
@@ -104,38 +104,38 @@
       "status": "ok",
       "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
       "retrieval": "official_cascade",
-      "quoted_at": "2026-12-23T22:58:21+08:00",
+      "quoted_at": "2026-12-24T15:26:53+08:00",
       "bank_name": "國泰世華 → 台新（依幣別回退）",
       "cash_sell": {
-        "USD": 33.43,
-        "EUR": 35.91,
-        "JPY": 0.209,
-        "CNY": 4.986
+        "USD": 33.34,
+        "EUR": 35.89,
+        "JPY": 0.2083,
+        "CNY": 4.988
       },
       "currency_sources": {
         "USD": {
           "bank": "cathay",
           "bank_name": "國泰世華銀行",
           "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
-          "quoted_at": "2026-12-23T22:58:21+08:00"
+          "quoted_at": "2026-12-24T15:26:53+08:00"
         },
         "EUR": {
           "bank": "cathay",
           "bank_name": "國泰世華銀行",
           "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
-          "quoted_at": "2026-12-23T22:58:21+08:00"
+          "quoted_at": "2026-12-24T15:26:53+08:00"
         },
         "JPY": {
           "bank": "cathay",
           "bank_name": "國泰世華銀行",
           "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
-          "quoted_at": "2026-12-23T22:58:21+08:00"
+          "quoted_at": "2026-12-24T15:26:53+08:00"
         },
         "CNY": {
           "bank": "cathay",
           "bank_name": "國泰世華銀行",
           "source": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
-          "quoted_at": "2026-12-23T22:58:21+08:00"
+          "quoted_at": "2026-12-24T15:26:53+08:00"
         }
       },
       "unsupported": [
@@ -146,15 +146,15 @@
       "status": "ok",
       "source": "https://exchange.ruamthai.com/en/shop/grand-superrich",
       "retrieval": "third_party_mirror",
-      "quoted_at": "2026-12-23T21:56:24.374981+07:00",
+      "quoted_at": "2026-12-24T14:25:56.982089+07:00",
       "timestamp_type": "mirror_fetch_age_estimate",
       "cash_buy": {
         "CNY": 5.07,
-        "EUR": 36.3,
-        "JPY": 0.211,
-        "KRW": 0.0253,
-        "TWD": 1.03,
-        "USD": 34.0
+        "EUR": 36.15,
+        "JPY": 0.2105,
+        "KRW": 0.0252,
+        "TWD": 1.02,
+        "USD": 33.91
       },
       "denomination_labels": {
         "CNY": "CNY 100",
